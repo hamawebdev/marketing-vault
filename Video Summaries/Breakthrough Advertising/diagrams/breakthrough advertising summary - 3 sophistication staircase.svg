@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40.0 -110.0 1430.0 1351.0" width="1430" height="1351" font-family='Helvetica, Arial, sans-serif'>
+<rect x="-40.0" y="-110.0" width="1430.0" height="1351.0" fill="#ffffff"/>
+<text font-size="18" fill="#868e96" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="0.0" y="-58.8">My visual (not from the video): the 5 sophistication levels as a staircase, told with his light bulb story</tspan></text>
+<text font-size="28" fill="#1e1e1e" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="0.0" y="17.5">Market sophistication = how tired the market is of claims like yours (≈ saturation)</tspan></text>
+<rect x="0.0" y="640.0" width="260.0" height="120.0" rx="0" fill="#e9ecef" stroke="#495057" stroke-width="1.5"/>
+<text font-size="24" fill="#495057" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="12.0" y="665.0">Level 1</tspan></text>
+<text font-size="18" fill="#1e1e1e" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="12.0" y="697.2">New product: just say what it</tspan><tspan x="12.0" y="719.8">does</tspan></text>
+<rect x="0.0" y="780.0" width="260.0" height="190.0" rx="12" fill="#ffffff" stroke="#495057" stroke-width="1.5"/>
+<text font-size="16" fill="#1e1e1e" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="12.0" y="802.0">Car: &quot;You can drive this without a</tspan><tspan x="12.0" y="822.0">horse.&quot; Also the first light bulb,</tspan><tspan x="12.0" y="842.0">the first AI. Nobody here will ever</tspan><tspan x="12.0" y="862.0">be in level 1.</tspan></text>
+<rect x="270.0" y="545.0" width="260.0" height="215.0" rx="0" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<text font-size="24" fill="#1971c2" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="282.0" y="570.0">Level 2</tspan></text>
+<text font-size="18" fill="#1e1e1e" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="282.0" y="602.2">Bigger claim (one-up the</tspan><tspan x="282.0" y="624.8">competitors)</tspan></text>
+<rect x="270.0" y="780.0" width="260.0" height="190.0" rx="12" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+<text font-size="16" fill="#1e1e1e" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="282.0" y="802.0">&quot;This light bulb shines brighter</tspan><tspan x="282.0" y="822.0">than everyone else&#x27;s.&quot;</tspan></text>
+<rect x="540.0" y="450.0" width="260.0" height="310.0" rx="0" fill="#b2f2bb" stroke="#2f9e44" stroke-width="1.5"/>
+<text font-size="24" fill="#2f9e44" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="552.0" y="475.0">Level 3</tspan></text>
+<text font-size="18" fill="#1e1e1e" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="552.0" y="507.2">New mechanism, same</tspan><tspan x="552.0" y="529.8">problem</tspan></text>
+<rect x="540.0" y="780.0" width="260.0" height="190.0" rx="12" fill="#ffffff" stroke="#2f9e44" stroke-width="1.5"/>
+<text font-size="16" fill="#1e1e1e" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="552.0" y="802.0">&quot;Our bulbs are made with LEDs,</tspan><tspan x="552.0" y="822.0">good for your eyes.&quot;</tspan></text>
+<rect x="810.0" y="355.0" width="260.0" height="405.0" rx="0" fill="#ffd8a8" stroke="#e8590c" stroke-width="1.5"/>
+<text font-size="24" fill="#e8590c" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="822.0" y="380.0">Level 4</tspan></text>
+<text font-size="18" fill="#1e1e1e" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="822.0" y="412.2">Better version of the</tspan><tspan x="822.0" y="434.8">mechanism</tspan></text>
+<rect x="810.0" y="780.0" width="260.0" height="190.0" rx="12" fill="#ffffff" stroke="#e8590c" stroke-width="1.5"/>
+<text font-size="16" fill="#1e1e1e" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="822.0" y="802.0">&quot;Our LEDs are 50× brighter, last</tspan><tspan x="822.0" y="822.0">50× longer.&quot;</tspan></text>
+<rect x="1080.0" y="260.0" width="260.0" height="500.0" rx="0" fill="#ffc9c9" stroke="#e03131" stroke-width="1.5"/>
+<text font-size="24" fill="#e03131" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="1092.0" y="285.0">Level 5</tspan></text>
+<text font-size="18" fill="#1e1e1e" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="1092.0" y="317.2">Nobody believes claims:</tspan><tspan x="1092.0" y="339.8">identity</tspan></text>
+<rect x="1080.0" y="780.0" width="260.0" height="190.0" rx="12" fill="#ffffff" stroke="#e03131" stroke-width="1.5"/>
+<text font-size="16" fill="#1e1e1e" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="1092.0" y="802.0">Cars today: every car has</tspan><tspan x="1092.0" y="822.0">Bluetooth and good mileage. He</tspan><tspan x="1092.0" y="842.0">bought a Mercedes for status,</tspan><tspan x="1092.0" y="862.0">not A to B (that would be a</tspan><tspan x="1092.0" y="882.0">Honda). Lamborghini = an</tspan><tspan x="1092.0" y="902.0">identity.</tspan></text>
+<path d="M1150.0,250.0 Q935.0,-12.5 700.0,415.0" fill="none" stroke="#c2255c" stroke-width="2.5" stroke-linecap="round"/>
+<polyline points="699.4,399.0 700.0,415.0 713.8,407.0" fill="none" stroke="#c2255c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="788.9" y="136.8" width="282.2" height="46.5" fill="#ffffff"/>
+<text font-size="17" fill="#c2255c" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan x="930.0" y="149.4">someone invents a new mechanism:</tspan><tspan x="930.0" y="170.6">market cycles back to level 3</tspan></text>
+<text font-size="19" fill="#495057" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="30.0" y="81.9">Level 2 emphasises the CLAIM.</tspan><tspan x="30.0" y="105.6">Level 4 emphasises the MECHANISM.</tspan></text>
+<rect x="540.0" y="430.0" width="260.0" height="6.0" rx="0" fill="#2f9e44" stroke="none" stroke-width="0"/>
+<text font-size="18" fill="#2f9e44" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="548.0" y="401.2">★ his target</tspan></text>
+<rect x="0.0" y="1000.0" width="430.0" height="47.5" rx="12" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<text font-size="22" fill="#1e1e1e" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan x="215.0" y="1023.8">How to determine it</tspan></text>
+<rect x="0.0" y="1047.5" width="430.0" height="153.5" rx="12" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
+<text font-size="17" fill="#1e1e1e" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="14.0" y="1072.1">1. Analyze your product &amp; the problem it solves: find</tspan><tspan x="14.0" y="1093.4">something unique (none = you won&#x27;t stand out)</tspan><tspan x="14.0" y="1114.6">2. List every competitor selling the same product</tspan><tspan x="14.0" y="1135.9">(what claims?)</tspan><tspan x="14.0" y="1157.1">3. List everyone solving the same problem (indirect</tspan><tspan x="14.0" y="1178.4">competitors)</tspan></text>
+<rect x="460.0" y="1000.0" width="430.0" height="47.5" rx="12" fill="#ffd8a8" stroke="#e8590c" stroke-width="1.5"/>
+<text font-size="22" fill="#1e1e1e" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan x="675.0" y="1023.8">Ads and product</tspan></text>
+<rect x="460.0" y="1047.5" width="430.0" height="132.2" rx="12" fill="#ffffff" stroke="#e8590c" stroke-width="1.5"/>
+<text font-size="17" fill="#1e1e1e" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="474.0" y="1072.1">Higher level = more belief to build, changes what you</tspan><tspan x="474.0" y="1093.4">can claim.</tspan><tspan x="474.0" y="1114.6">Lower level = easier to sell (&quot;winning products&quot;). A</tspan><tspan x="474.0" y="1135.9">true level 3 product sells itself.</tspan><tspan x="474.0" y="1157.1">Level 5 is not &quot;cooked&quot;: it needs identity marketing.</tspan></text>
+<rect x="920.0" y="1000.0" width="430.0" height="47.5" rx="12" fill="#ffc9c9" stroke="#e03131" stroke-width="1.5"/>
+<text font-size="22" fill="#1e1e1e" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan x="1135.0" y="1023.8">Mismatch kills ads</tspan></text>
+<rect x="920.0" y="1047.5" width="430.0" height="111.0" rx="12" fill="#ffffff" stroke="#e03131" stroke-width="1.5"/>
+<text font-size="17" fill="#1e1e1e" text-anchor="start" dominant-baseline="central" xml:space="preserve"><tspan x="934.0" y="1072.1">&quot;Our water has electrolytes!&quot; is level 3 marketing in a</tspan><tspan x="934.0" y="1093.4">level 5 water market: we have all heard it, it won&#x27;t sell.</tspan><tspan x="934.0" y="1114.6">Needs level 5 (identity).</tspan><tspan x="934.0" y="1135.9">Beginners: avoid level 5; look for level 3 or 4.</tspan></text>
+</svg>
